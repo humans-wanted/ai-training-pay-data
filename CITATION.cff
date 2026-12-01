@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "AI training pay: listed hourly rates"
+abstract: "Median and quartile listed starting hourly rates (USD) of open paid AI training projects, overall and by field, language and platform, counted daily from the platforms' public listings."
+authors:
+  - name: "Humans Wanted"
+    website: "https://humanswanted.io"
+url: "https://humanswanted.io/pay"
+license: CC-BY-4.0
+keywords:
+  - AI training
+  - data annotation
+  - pay
+  - hourly rates
+  - labor market

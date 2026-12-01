@@ -1,0 +1,63 @@
+name: Update data
+
+# Every day: fetch the current pay tables and commit them when they changed.
+# On the 1st of each month: publish the month that just ended as a release.
+# Zenodo archives each release and gives it a DOI.
+on:
+  schedule:
+    - cron: "20 7 * * *"
+  workflow_dispatch:
+    inputs:
+      release_month:
+        description: "Publish a release for this month (yyyy-mm). Leave empty for a normal update."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch and file today's tables
+        run: python3 scripts/update.py
+
+      - name: Commit when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Data: $(head -2 data/latest.csv | tail -1 | cut -d, -f1)"
+            git push
+          fi
+
+      - name: Publish last month's release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MONTH_INPUT: ${{ github.event.inputs.release_month }}
+        run: |
+          if [ -n "$MONTH_INPUT" ]; then
+            MONTH="$MONTH_INPUT"
+          elif [ "$(date -u +%d)" = "01" ]; then
+            MONTH="$(date -u -d 'yesterday' +%Y-%m)"
+          else
+            echo "Not the 1st: no release."; exit 0
+          fi
+          case "$MONTH" in [0-9][0-9][0-9][0-9]-[0-9][0-9]) ;; *) echo "Bad month: $MONTH"; exit 1 ;; esac
+          FILE="data/monthly/$MONTH.csv"
+          if [ ! -f "$FILE" ]; then echo "No data for $MONTH."; exit 0; fi
+          TAG="v${MONTH/-/.}"
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "$TAG already published."; exit 0; fi
+          COUNTED="$(head -2 "$FILE" | tail -1 | cut -d, -f1)"
+          gh release create "$TAG" "$FILE" data/history.csv \
+            --title "AI training pay, $MONTH" \
+            --notes "Listed hourly rates for paid AI training work, as counted on $COUNTED (the last count of $MONTH). Method and field definitions are in the README. Live tables: https://humanswanted.io/pay"

@@ -1,0 +1,10 @@
+{
+  "title": "AI training pay: listed hourly rates",
+  "upload_type": "dataset",
+  "description": "<p>Median and quartile listed starting hourly rates (USD) of open paid AI training projects (evaluating AI answers, data annotation, writing, translation, voice work and expert review), overall and by field, language and platform. Counted daily from the platforms' own public listings by Humans Wanted; each release is the last count of one month, with the full daily history.</p><p>These are listings, not earnings: a listed rate says nothing about hours of work, which are not guaranteed. Method, field definitions and live tables: <a href=\"https://humanswanted.io/pay\">https://humanswanted.io/pay</a>.</p>",
+  "creators": [{ "name": "Humans Wanted" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["AI training", "data annotation", "pay", "hourly rates", "labor market", "human data"],
+  "related_identifiers": [{ "identifier": "https://humanswanted.io/pay", "relation": "isSupplementTo", "scheme": "url" }]
+}

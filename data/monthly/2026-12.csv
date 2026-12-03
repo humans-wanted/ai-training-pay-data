@@ -1,54 +1,52 @@
 date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_start_usd_per_hour,p75_start_usd_per_hour
-2026-12-02,all,All listings,5187,2833,15,45,65
-2026-12-02,expertise,No particular expertise,1227,387,8,20,40
-2026-12-02,field,Finance,343,163,30,70,105
-2026-12-02,field,Law,162,103,48,70,100
-2026-12-02,field,Medicine,690,346,40,65,100
-2026-12-02,field,Math & stats,237,152,40,65,70
-2026-12-02,field,Operations,289,208,20,45,70
-2026-12-02,field,Languages,1496,757,14,40,65
-2026-12-02,field,Software,1043,666,15,30,55
-2026-12-02,field,Writing,685,370,16,30,65
-2026-12-02,field,Annotation,1347,766,12,25,50
-2026-12-02,field,Voice & speech,497,192,12,18,33
-2026-12-02,language,French,127,86,23,65,65
-2026-12-02,language,Arabic,85,33,12,60,65
-2026-12-02,language,Indonesian,30,19,8,60,65
-2026-12-02,language,German,107,59,15,48,65
-2026-12-02,language,Spanish,203,76,16,40,65
-2026-12-02,language,Japanese,54,27,12,40,65
-2026-12-02,language,Korean,52,25,12,40,65
-2026-12-02,language,Russian,42,24,15,40,65
-2026-12-02,language,Hindi,35,23,15,40,65
-2026-12-02,language,Dutch,61,20,15,40,65
-2026-12-02,language,Chinese,87,46,13,35,60
-2026-12-02,language,Italian,55,22,12,32,65
-2026-12-02,language,Portuguese,95,42,15,26,65
-2026-12-02,language,Turkish,22,14,8,25,40
-2026-12-02,language,Vietnamese,20,11,8,25,60
-2026-12-02,language,Thai,14,9,8,25,60
-2026-12-02,language,Swedish,51,24,10,23,65
-2026-12-02,language,Polish,34,9,14,17,40
-2026-12-02,platform,Alpheva AI,125,124,110,150,180
-2026-12-02,platform,Terac,47,17,40,100,100
-2026-12-02,platform,AfterQuery,224,222,68,85,115
-2026-12-02,platform,Begun,125,125,70,80,100
-2026-12-02,platform,Meridial,818,809,8,65,65
-2026-12-02,platform,Mercor,307,302,40,60,90
-2026-12-02,platform,micro1,295,97,50,60,70
-2026-12-02,platform,BabelAudio,42,32,26,60,60
-2026-12-02,platform,Alignerr,59,59,15,55,55
-2026-12-02,platform,Rex,32,31,45,50,70
-2026-12-02,platform,Xperteez Technology,26,26,16,50,60
-2026-12-02,platform,Rise Data Labs,42,5,50,50,70
-2026-12-02,platform,AnyoneAI,208,112,30,45,65
-2026-12-02,platform,Sovrano,57,23,40,40,40
-2026-12-02,platform,xAI,20,20,35,35,45
-2026-12-02,platform,Anyone AI,48,22,30,30,45
-2026-12-02,platform,Turing,365,365,15,25,30
-2026-12-02,platform,LXT,22,8,22,24,25
-2026-12-02,platform,Perle,62,5,13,20,20
-2026-12-02,platform,Welo Data,379,175,7,18,30
-2026-12-02,platform,Innodata,92,90,15,15,15
-2026-12-02,platform,Claru,60,60,7,15,25
-2026-12-02,platform,OpenTrain,46,31,10,15,20
+2026-12-03,all,All listings,4786,2469,20,60,70
+2026-12-03,expertise,No particular expertise,1191,346,8,23,40
+2026-12-03,field,Finance,313,132,70,100,115
+2026-12-03,field,Law,145,90,50,75,110
+2026-12-03,field,Medicine,624,289,55,65,100
+2026-12-03,field,Math & stats,204,119,60,65,110
+2026-12-03,field,Operations,242,159,30,55,85
+2026-12-03,field,Software,833,459,25,45,65
+2026-12-03,field,Writing,578,272,24,45,65
+2026-12-03,field,Languages,1416,680,15,40,65
+2026-12-03,field,Annotation,1186,626,8,30,55
+2026-12-03,field,Voice & speech,468,158,10,20,35
+2026-12-03,language,French,123,80,32,65,65
+2026-12-03,language,German,105,52,18,65,65
+2026-12-03,language,Arabic,79,27,8,65,65
+2026-12-03,language,Japanese,46,21,25,65,65
+2026-12-03,language,Korean,47,21,12,65,65
+2026-12-03,language,Indonesian,29,17,8,65,65
+2026-12-03,language,Hindi,33,21,18,60,65
+2026-12-03,language,Russian,39,21,15,50,65
+2026-12-03,language,Dutch,61,20,15,50,65
+2026-12-03,language,Spanish,191,67,22,40,65
+2026-12-03,language,Chinese,84,41,10,40,65
+2026-12-03,language,Thai,12,7,6,40,65
+2026-12-03,language,Polish,31,6,9,40,65
+2026-12-03,language,Portuguese,83,35,15,38,65
+2026-12-03,language,Italian,52,19,15,34,65
+2026-12-03,language,Turkish,19,12,8,34,50
+2026-12-03,language,Vietnamese,19,10,8,30,60
+2026-12-03,language,Swedish,51,22,10,23,65
+2026-12-03,platform,Alpheva AI,125,124,110,150,180
+2026-12-03,platform,Terac,48,17,60,100,109
+2026-12-03,platform,AfterQuery,224,222,68,85,115
+2026-12-03,platform,Begun,152,152,70,80,100
+2026-12-03,platform,Meridial,818,809,8,65,65
+2026-12-03,platform,Mercor,307,302,40,60,90
+2026-12-03,platform,micro1,307,105,50,60,70
+2026-12-03,platform,BabelAudio,42,32,26,60,60
+2026-12-03,platform,Alignerr,59,59,15,55,55
+2026-12-03,platform,Rex,32,31,45,50,70
+2026-12-03,platform,Rise Data Labs,42,5,50,50,70
+2026-12-03,platform,AnyoneAI,208,112,30,45,65
+2026-12-03,platform,Sovrano,54,20,40,40,40
+2026-12-03,platform,xAI,20,20,35,35,45
+2026-12-03,platform,Anyone AI,48,22,30,30,45
+2026-12-03,platform,LXT,22,8,22,24,25
+2026-12-03,platform,Welo Data,366,173,7,20,32
+2026-12-03,platform,Perle,62,5,13,20,20
+2026-12-03,platform,Innodata,92,90,15,15,15
+2026-12-03,platform,Claru,60,60,7,15,25
+2026-12-03,platform,OpenTrain,47,31,10,15,20

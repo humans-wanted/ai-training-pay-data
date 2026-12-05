@@ -1,0 +1,47 @@
+date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_start_usd_per_hour,p75_start_usd_per_hour
+2026-12-05,all,All listings,4599,2294,15,55,65
+2026-12-05,expertise,No particular expertise,1123,342,8,23,40
+2026-12-05,field,Finance,299,120,65,90,100
+2026-12-05,field,Law,136,79,50,70,100
+2026-12-05,field,Medicine,573,239,55,65,100
+2026-12-05,field,Math & stats,172,97,60,65,75
+2026-12-05,field,Operations,265,165,25,55,80
+2026-12-05,field,Software,775,405,21,45,65
+2026-12-05,field,Languages,1406,712,15,40,65
+2026-12-05,field,Writing,594,283,20,35,65
+2026-12-05,field,Voice & speech,392,158,10,20,35
+2026-12-05,field,Annotation,1019,528,8,15,45
+2026-12-05,language,French,122,81,32,65,65
+2026-12-05,language,German,99,52,18,65,65
+2026-12-05,language,Arabic,65,27,8,65,65
+2026-12-05,language,Japanese,48,21,25,65,65
+2026-12-05,language,Indonesian,29,18,8,65,65
+2026-12-05,language,Korean,48,23,8,60,65
+2026-12-05,language,Hindi,34,21,18,60,65
+2026-12-05,language,Russian,35,22,15,50,65
+2026-12-05,language,Spanish,189,69,20,40,65
+2026-12-05,language,Chinese,86,40,10,40,65
+2026-12-05,language,Dutch,61,21,15,40,65
+2026-12-05,language,Thai,12,7,6,40,65
+2026-12-05,language,Polish,30,6,9,40,65
+2026-12-05,language,Portuguese,83,36,15,38,65
+2026-12-05,language,Turkish,17,12,8,34,50
+2026-12-05,language,Italian,48,21,15,32,65
+2026-12-05,language,Vietnamese,19,10,8,30,60
+2026-12-05,language,Swedish,51,23,10,23,65
+2026-12-05,platform,Alpheva AI,125,124,110,150,180
+2026-12-05,platform,Terac,47,16,60,100,112
+2026-12-05,platform,Begun,201,201,70,80,100
+2026-12-05,platform,Meridial,818,809,8,65,65
+2026-12-05,platform,Mercor,319,315,40,60,90
+2026-12-05,platform,micro1,326,106,50,60,80
+2026-12-05,platform,BabelAudio,42,32,26,60,60
+2026-12-05,platform,Rex,32,31,45,50,70
+2026-12-05,platform,AnyoneAI,209,112,30,45,65
+2026-12-05,platform,Sovrano,54,19,40,40,40
+2026-12-05,platform,LXT,22,8,22,24,25
+2026-12-05,platform,Welo Data,369,175,7,20,32
+2026-12-05,platform,Innodata,92,90,15,15,15
+2026-12-05,platform,Alignerr,81,65,15,15,55
+2026-12-05,platform,Claru,60,60,7,15,25
+2026-12-05,platform,OpenTrain,46,31,10,15,20

@@ -296,3 +296,49 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-05,platform,Terac,47,16,60,100,112
 2026-12-05,platform,Welo Data,369,175,7,20,32
 2026-12-05,platform,micro1,326,106,50,60,80
+2026-12-06,all,All listings,4591,2257,15,50,65
+2026-12-06,expertise,No particular expertise,1150,348,8,20,40
+2026-12-06,field,Annotation,1037,525,8,15,40
+2026-12-06,field,Finance,287,108,60,80,100
+2026-12-06,field,Languages,1435,728,15,40,65
+2026-12-06,field,Law,135,76,50,70,100
+2026-12-06,field,Math & stats,172,96,60,65,75
+2026-12-06,field,Medicine,567,235,60,65,100
+2026-12-06,field,Operations,260,157,25,55,80
+2026-12-06,field,Software,765,401,21,45,65
+2026-12-06,field,Voice & speech,429,160,10,20,35
+2026-12-06,field,Writing,596,283,20,30,65
+2026-12-06,language,Arabic,68,28,20,65,65
+2026-12-06,language,Chinese,89,41,10,40,60
+2026-12-06,language,Dutch,62,21,15,40,65
+2026-12-06,language,French,124,82,27,65,65
+2026-12-06,language,German,99,52,18,65,65
+2026-12-06,language,Hindi,33,21,18,60,65
+2026-12-06,language,Indonesian,30,18,8,65,65
+2026-12-06,language,Italian,49,21,15,32,65
+2026-12-06,language,Japanese,49,21,25,65,65
+2026-12-06,language,Korean,49,23,8,60,65
+2026-12-06,language,Polish,31,6,9,40,65
+2026-12-06,language,Portuguese,86,37,15,34,65
+2026-12-06,language,Russian,35,22,15,50,65
+2026-12-06,language,Spanish,188,69,20,40,65
+2026-12-06,language,Swedish,50,23,10,23,65
+2026-12-06,language,Thai,13,7,6,40,65
+2026-12-06,language,Turkish,17,12,8,34,50
+2026-12-06,language,Vietnamese,20,10,8,30,60
+2026-12-06,platform,Alignerr,81,65,15,15,55
+2026-12-06,platform,Alpheva AI,125,124,110,150,180
+2026-12-06,platform,AnyoneAI,209,112,30,45,65
+2026-12-06,platform,BabelAudio,42,32,26,60,60
+2026-12-06,platform,Begun,170,170,70,80,100
+2026-12-06,platform,Claru,60,60,7,15,25
+2026-12-06,platform,Innodata,92,90,15,15,15
+2026-12-06,platform,LXT,22,8,22,24,25
+2026-12-06,platform,Mercor,311,308,40,60,90
+2026-12-06,platform,Meridial,818,809,8,65,65
+2026-12-06,platform,OpenTrain,47,32,10,15,20
+2026-12-06,platform,Rex,32,31,45,50,70
+2026-12-06,platform,Sovrano,54,19,40,40,40
+2026-12-06,platform,Terac,45,15,25,100,110
+2026-12-06,platform,Welo Data,369,175,7,20,32
+2026-12-06,platform,micro1,324,105,50,60,80

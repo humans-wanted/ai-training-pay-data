@@ -342,3 +342,52 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-06,platform,Terac,45,15,25,100,110
 2026-12-06,platform,Welo Data,369,175,7,20,32
 2026-12-06,platform,micro1,324,105,50,60,80
+2026-12-07,all,All listings,5043,2526,20,55,70
+2026-12-07,expertise,No particular expertise,1253,366,8,20,40
+2026-12-07,field,Annotation,1351,636,8,30,55
+2026-12-07,field,Finance,317,132,65,93,113
+2026-12-07,field,Languages,1527,753,15,40,65
+2026-12-07,field,Law,155,91,50,80,115
+2026-12-07,field,Math & stats,186,110,60,65,100
+2026-12-07,field,Medicine,636,306,50,65,100
+2026-12-07,field,Operations,264,167,25,55,80
+2026-12-07,field,Software,908,454,23,45,65
+2026-12-07,field,Voice & speech,601,173,10,20,35
+2026-12-07,field,Writing,602,298,20,30,65
+2026-12-07,language,Arabic,71,28,20,65,65
+2026-12-07,language,Chinese,93,43,10,40,65
+2026-12-07,language,Dutch,68,22,14,40,65
+2026-12-07,language,French,130,82,27,65,65
+2026-12-07,language,German,105,52,18,65,65
+2026-12-07,language,Hindi,37,21,18,60,65
+2026-12-07,language,Indonesian,37,18,8,65,65
+2026-12-07,language,Italian,52,20,17,34,65
+2026-12-07,language,Japanese,51,22,13,65,65
+2026-12-07,language,Korean,50,23,8,60,65
+2026-12-07,language,Polish,35,6,9,40,65
+2026-12-07,language,Portuguese,93,37,15,34,65
+2026-12-07,language,Russian,39,22,15,50,65
+2026-12-07,language,Spanish,191,70,16,40,65
+2026-12-07,language,Swedish,54,24,10,23,65
+2026-12-07,language,Thai,19,7,6,40,65
+2026-12-07,language,Turkish,19,12,8,34,50
+2026-12-07,language,Vietnamese,25,10,8,30,60
+2026-12-07,platform,AfterQuery,224,222,68,85,115
+2026-12-07,platform,Alignerr,69,61,15,15,55
+2026-12-07,platform,Alpheva AI,125,124,110,150,180
+2026-12-07,platform,AnyoneAI,209,112,30,45,65
+2026-12-07,platform,BabelAudio,42,32,26,60,60
+2026-12-07,platform,Begun,179,179,20,80,100
+2026-12-07,platform,Claru,60,60,7,15,25
+2026-12-07,platform,Grayder,27,27,15,30,50
+2026-12-07,platform,Innodata,92,90,15,15,15
+2026-12-07,platform,LXT,22,8,22,24,25
+2026-12-07,platform,Mercor,304,301,40,60,90
+2026-12-07,platform,Meridial,818,809,8,65,65
+2026-12-07,platform,OpenTrain,46,32,10,15,20
+2026-12-07,platform,Rex,32,31,45,50,70
+2026-12-07,platform,Sovrano,54,19,40,40,40
+2026-12-07,platform,Terac,44,15,25,100,110
+2026-12-07,platform,Volga Partners,23,23,6,11,18
+2026-12-07,platform,Welo Data,369,176,7,20,32
+2026-12-07,platform,micro1,318,102,50,60,80

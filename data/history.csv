@@ -439,3 +439,55 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-08,platform,Terac,46,16,60,100,110
 2026-12-08,platform,Welo Data,353,162,9,20,34
 2026-12-08,platform,micro1,306,101,50,60,80
+2026-12-09,all,All listings,5743,3082,20,60,80
+2026-12-09,expertise,No particular expertise,1334,442,8,20,40
+2026-12-09,field,Annotation,1424,657,8,20,50
+2026-12-09,field,Finance,660,203,17,70,100
+2026-12-09,field,Languages,1841,875,12,30,65
+2026-12-09,field,Law,197,124,50,70,100
+2026-12-09,field,Math & stats,226,126,60,65,90
+2026-12-09,field,Medicine,722,391,50,65,100
+2026-12-09,field,Operations,415,241,45,65,90
+2026-12-09,field,Software,953,524,15,45,65
+2026-12-09,field,Voice & speech,657,204,9,15,25
+2026-12-09,field,Writing,812,482,20,40,70
+2026-12-09,language,Arabic,77,33,12,60,65
+2026-12-09,language,Chinese,105,48,13,24,60
+2026-12-09,language,Dutch,61,23,8,18,65
+2026-12-09,language,French,155,95,20,65,65
+2026-12-09,language,German,125,60,18,60,65
+2026-12-09,language,Hindi,56,24,10,40,65
+2026-12-09,language,Indonesian,51,21,8,40,65
+2026-12-09,language,Italian,64,23,12,20,65
+2026-12-09,language,Japanese,70,31,14,60,65
+2026-12-09,language,Korean,68,32,12,40,65
+2026-12-09,language,Polish,41,12,12,20,65
+2026-12-09,language,Portuguese,106,47,15,26,65
+2026-12-09,language,Russian,52,24,15,60,65
+2026-12-09,language,Spanish,278,84,15,40,65
+2026-12-09,language,Swedish,59,27,10,14,65
+2026-12-09,language,Thai,23,9,8,9,60
+2026-12-09,language,Turkish,20,11,10,34,50
+2026-12-09,language,Vietnamese,37,12,8,15,40
+2026-12-09,platform,Alignerr,59,59,15,55,55
+2026-12-09,platform,Alpheva AI,125,124,110,150,180
+2026-12-09,platform,AnyoneAI,208,112,30,45,65
+2026-12-09,platform,BabelAudio,42,32,26,60,60
+2026-12-09,platform,Begun,198,198,20,70,100
+2026-12-09,platform,Claru,60,60,7,15,25
+2026-12-09,platform,Grayder,29,29,15,30,35
+2026-12-09,platform,Handshake AI,246,245,75,80,110
+2026-12-09,platform,Innodata,92,90,15,15,15
+2026-12-09,platform,LXT,21,8,22,24,25
+2026-12-09,platform,Lionbridge AI,42,26,10,12,12
+2026-12-09,platform,Mercor,309,306,40,60,90
+2026-12-09,platform,Meridial,811,802,8,65,65
+2026-12-09,platform,OpenTrain,47,33,10,15,20
+2026-12-09,platform,RWS TrainAI,126,8,12,14,16
+2026-12-09,platform,Rex,32,31,45,50,70
+2026-12-09,platform,Sovrano,54,19,40,40,40
+2026-12-09,platform,Terac,48,17,60,100,100
+2026-12-09,platform,Volga Partners,78,72,7,11,15
+2026-12-09,platform,Weekday,326,317,60,70,100
+2026-12-09,platform,Welo Data,355,170,9,20,34
+2026-12-09,platform,micro1,290,274,30,60,80

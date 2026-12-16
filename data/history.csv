@@ -831,54 +831,54 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-15,platform,Your Personal AI,282,85,20,20,25
 2026-12-15,platform,micro1,326,312,35,60,80
 2026-12-15,platform,uTest,80,35,12,30,90
-2026-12-16,all,All listings,7681,3127,21,50,90
-2026-12-16,expertise,No particular expertise,1566,494,13,20,30
-2026-12-16,field,Annotation,1858,661,15,40,75
-2026-12-16,field,Finance,419,241,70,98,115
-2026-12-16,field,Languages,3502,804,15,20,30
-2026-12-16,field,Law,334,173,65,80,113
-2026-12-16,field,Math & stats,285,125,50,80,120
-2026-12-16,field,Medicine,658,395,58,98,130
-2026-12-16,field,Operations,256,129,70,84,100
-2026-12-16,field,Software,1206,554,45,60,90
-2026-12-16,field,Voice & speech,1189,264,11,20,22
-2026-12-16,field,Writing,209,83,32,60,80
+2026-12-16,all,All listings,7649,3132,21,51,90
+2026-12-16,expertise,No particular expertise,1550,497,14,20,30
+2026-12-16,field,Annotation,1831,662,15,40,75
+2026-12-16,field,Finance,424,245,70,95,115
+2026-12-16,field,Languages,3485,803,15,20,30
+2026-12-16,field,Law,333,173,65,80,113
+2026-12-16,field,Math & stats,288,128,55,80,120
+2026-12-16,field,Medicine,656,394,58,98,130
+2026-12-16,field,Operations,256,129,63,84,100
+2026-12-16,field,Software,1205,559,45,60,90
+2026-12-16,field,Voice & speech,1161,264,11,20,22
+2026-12-16,field,Writing,210,83,32,60,80
 2026-12-16,language,Arabic,208,23,12,20,30
 2026-12-16,language,Bengali,55,10,7,15,30
 2026-12-16,language,Bulgarian,74,41,5,10,14
 2026-12-16,language,Catalan,25,7,11,20,170
-2026-12-16,language,Chinese,219,64,18,30,40
+2026-12-16,language,Chinese,220,64,18,30,40
 2026-12-16,language,Croatian,35,7,9,26,30
 2026-12-16,language,Czech,59,8,9,30,170
-2026-12-16,language,Danish,123,45,7,12,14
-2026-12-16,language,Dutch,141,41,18,30,30
-2026-12-16,language,Finnish,56,10,10,35,40
-2026-12-16,language,French,265,56,18,30,32
-2026-12-16,language,German,247,36,17,30,48
-2026-12-16,language,Greek,75,40,5,10,14
+2026-12-16,language,Danish,122,45,7,12,14
+2026-12-16,language,Dutch,140,41,18,30,30
+2026-12-16,language,Finnish,55,10,10,35,40
+2026-12-16,language,French,264,56,18,30,32
+2026-12-16,language,German,247,35,17,30,48
+2026-12-16,language,Greek,74,40,5,10,14
 2026-12-16,language,Gujarati,43,6,4,15,30
 2026-12-16,language,Hebrew,92,43,5,12,14
-2026-12-16,language,Hindi,118,18,5,15,30
+2026-12-16,language,Hindi,117,17,5,15,30
 2026-12-16,language,Hungarian,41,8,8,20,170
 2026-12-16,language,Indonesian,69,13,5,15,30
 2026-12-16,language,Italian,135,31,17,30,30
-2026-12-16,language,Japanese,141,29,15,30,60
+2026-12-16,language,Japanese,139,29,15,30,60
 2026-12-16,language,Kannada,63,9,5,20,30
 2026-12-16,language,Korean,142,29,12,24,65
-2026-12-16,language,Lithuanian,35,12,20,20,30
-2026-12-16,language,Malay,86,43,5,11,14
+2026-12-16,language,Lithuanian,34,12,20,20,30
+2026-12-16,language,Malay,88,45,7,12,14
 2026-12-16,language,Malayalam,34,5,4,15,30
 2026-12-16,language,Marathi,61,17,15,20,30
-2026-12-16,language,Norwegian,121,42,5,12,14
-2026-12-16,language,Polish,77,25,20,30,30
-2026-12-16,language,Portuguese,179,34,15,30,32
+2026-12-16,language,Norwegian,120,42,5,12,14
+2026-12-16,language,Polish,76,25,20,30,30
+2026-12-16,language,Portuguese,177,34,10,30,30
 2026-12-16,language,Punjabi,45,13,11,20,20
 2026-12-16,language,Romanian,69,42,5,12,14
-2026-12-16,language,Russian,81,20,15,18,50
+2026-12-16,language,Russian,78,18,15,20,50
 2026-12-16,language,Serbian,25,5,20,20,20
 2026-12-16,language,Slovak,25,5,20,24,27
 2026-12-16,language,Spanish,396,81,15,20,35
-2026-12-16,language,Swedish,69,18,10,12,23
+2026-12-16,language,Swedish,68,18,10,12,23
 2026-12-16,language,Tagalog,32,9,30,60,105
 2026-12-16,language,Tamil,62,12,9,30,32
 2026-12-16,language,Telugu,63,12,7,15,30
@@ -902,20 +902,20 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-16,platform,Mercor,359,352,45,69,100
 2026-12-16,platform,Meridial,548,32,20,40,60
 2026-12-16,platform,OneForma,451,5,9,10,30
-2026-12-16,platform,OpenTrain,82,45,10,20,21
+2026-12-16,platform,OpenTrain,82,44,10,20,24
 2026-12-16,platform,Perle,264,6,13,20,20
 2026-12-16,platform,Prolific,490,253,30,30,130
 2026-12-16,platform,RWS TrainAI,126,8,12,14,16
-2026-12-16,platform,Rex,32,29,45,60,70
+2026-12-16,platform,Rex,33,29,45,60,70
 2026-12-16,platform,Rise Data Labs,116,88,15,20,20
 2026-12-16,platform,Sovrano,54,19,40,40,40
-2026-12-16,platform,TELUS Digital,73,29,6,9,14
-2026-12-16,platform,Terac,50,19,60,100,100
+2026-12-16,platform,TELUS Digital,75,31,6,9,14
+2026-12-16,platform,Terac,53,21,32,90,100
 2026-12-16,platform,Verita AI,20,14,50,60,100
 2026-12-16,platform,Volga Partners,90,63,6,11,14
-2026-12-16,platform,Weekday,281,254,60,70,90
-2026-12-16,platform,Welo Data,381,170,10,22,34
+2026-12-16,platform,Weekday,283,256,60,70,90
+2026-12-16,platform,Welo Data,379,168,10,22,34
 2026-12-16,platform,Workada,29,28,25,25,25
 2026-12-16,platform,Your Personal AI,282,85,20,20,25
-2026-12-16,platform,micro1,331,318,30,60,80
-2026-12-16,platform,uTest,83,37,15,45,85
+2026-12-16,platform,micro1,333,320,30,60,80
+2026-12-16,platform,uTest,86,40,15,45,100

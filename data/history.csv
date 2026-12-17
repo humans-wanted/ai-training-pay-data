@@ -919,3 +919,92 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-16,platform,Your Personal AI,282,85,20,20,25
 2026-12-16,platform,micro1,333,320,30,60,80
 2026-12-16,platform,uTest,86,40,15,45,100
+2026-12-17,all,All listings,8193,3606,23,50,90
+2026-12-17,expertise,No particular expertise,1633,557,10,20,30
+2026-12-17,field,Annotation,1848,672,15,40,75
+2026-12-17,field,Finance,448,262,60,90,115
+2026-12-17,field,Languages,3597,865,11,20,30
+2026-12-17,field,Law,338,175,60,80,110
+2026-12-17,field,Math & stats,310,150,55,80,121
+2026-12-17,field,Medicine,692,427,50,88,130
+2026-12-17,field,Operations,274,135,55,80,100
+2026-12-17,field,Software,1348,700,40,60,80
+2026-12-17,field,Voice & speech,1219,295,10,18,20
+2026-12-17,field,Writing,257,134,15,40,70
+2026-12-17,language,Arabic,209,24,12,20,30
+2026-12-17,language,Bengali,80,11,7,15,30
+2026-12-17,language,Bulgarian,74,41,5,10,14
+2026-12-17,language,Catalan,26,8,11,20,170
+2026-12-17,language,Chinese,225,64,13,30,40
+2026-12-17,language,Croatian,35,7,9,26,30
+2026-12-17,language,Czech,60,8,9,30,170
+2026-12-17,language,Danish,125,46,7,12,14
+2026-12-17,language,Dutch,150,49,14,30,30
+2026-12-17,language,Finnish,56,10,10,35,40
+2026-12-17,language,French,282,69,15,30,30
+2026-12-17,language,German,277,65,12,17,30
+2026-12-17,language,Greek,74,40,5,10,14
+2026-12-17,language,Gujarati,44,6,4,15,30
+2026-12-17,language,Hebrew,92,42,5,12,14
+2026-12-17,language,Hindi,121,20,10,15,30
+2026-12-17,language,Hungarian,41,7,7,20,170
+2026-12-17,language,Indonesian,74,14,5,15,30
+2026-12-17,language,Italian,157,51,12,21,30
+2026-12-17,language,Japanese,154,39,10,20,60
+2026-12-17,language,Kannada,64,9,5,20,30
+2026-12-17,language,Korean,159,41,10,13,32
+2026-12-17,language,Lithuanian,33,11,20,20,30
+2026-12-17,language,Malay,92,47,7,11,14
+2026-12-17,language,Malayalam,35,5,4,15,30
+2026-12-17,language,Marathi,86,18,15,20,30
+2026-12-17,language,Norwegian,122,42,5,12,14
+2026-12-17,language,Polish,77,25,17,30,30
+2026-12-17,language,Portuguese,193,48,10,18,30
+2026-12-17,language,Punjabi,45,13,11,20,20
+2026-12-17,language,Romanian,71,44,5,12,14
+2026-12-17,language,Russian,84,22,15,15,40
+2026-12-17,language,Serbian,24,5,20,20,20
+2026-12-17,language,Slovak,25,5,20,24,27
+2026-12-17,language,Spanish,451,108,15,25,40
+2026-12-17,language,Swedish,73,20,10,12,29
+2026-12-17,language,Tagalog,32,9,30,60,105
+2026-12-17,language,Tamil,85,12,9,15,32
+2026-12-17,language,Telugu,88,13,7,11,30
+2026-12-17,language,Thai,45,15,6,7,20
+2026-12-17,language,Turkish,40,12,10,18,38
+2026-12-17,language,Ukrainian,60,40,5,12,14
+2026-12-17,language,Urdu,37,5,9,11,30
+2026-12-17,language,Vietnamese,62,13,7,15,30
+2026-12-17,platform,AfterQuery,289,287,50,75,108
+2026-12-17,platform,Alignerr,544,544,18,40,60
+2026-12-17,platform,Alpheva AI,130,129,110,150,180
+2026-12-17,platform,AnyoneAI,202,109,30,45,65
+2026-12-17,platform,BabelAudio,62,36,7,18,60
+2026-12-17,platform,Begun,134,134,80,100,100
+2026-12-17,platform,Braintrust,41,40,40,75,100
+2026-12-17,platform,Claru,20,20,25,35,55
+2026-12-17,platform,Grayder,33,33,15,25,40
+2026-12-17,platform,IXO,257,235,53,79,105
+2026-12-17,platform,Innodata,44,39,15,15,40
+2026-12-17,platform,LXT,21,7,20,23,25
+2026-12-17,platform,Lionbridge AI,28,24,10,12,13
+2026-12-17,platform,Mercor,367,360,45,70,100
+2026-12-17,platform,Meridial,548,32,20,40,60
+2026-12-17,platform,OneForma,456,5,9,10,30
+2026-12-17,platform,OpenTrain,83,45,10,20,21
+2026-12-17,platform,Perle,264,6,13,20,20
+2026-12-17,platform,Prolific,495,253,30,30,130
+2026-12-17,platform,RWS TrainAI,126,8,12,14,16
+2026-12-17,platform,Rex,33,29,45,60,70
+2026-12-17,platform,Rise Data Labs,116,88,15,20,20
+2026-12-17,platform,Sovrano,54,19,40,40,40
+2026-12-17,platform,TELUS Digital,75,31,6,9,14
+2026-12-17,platform,Terac,61,26,40,85,100
+2026-12-17,platform,Verita AI,20,13,50,60,100
+2026-12-17,platform,Volga Partners,114,71,7,12,17
+2026-12-17,platform,Weekday,281,254,60,70,90
+2026-12-17,platform,Welo Data,374,169,9,22,34
+2026-12-17,platform,Workada,28,27,25,25,25
+2026-12-17,platform,Your Personal AI,282,85,20,20,25
+2026-12-17,platform,micro1,334,321,30,60,80
+2026-12-17,platform,uTest,93,44,15,45,100

@@ -1008,3 +1008,94 @@ date,group,name,open_listings,priced_listings,p25_start_usd_per_hour,median_star
 2026-12-17,platform,Your Personal AI,282,85,20,20,25
 2026-12-17,platform,micro1,334,321,30,60,80
 2026-12-17,platform,uTest,93,44,15,45,100
+2026-12-18,all,All listings,8897,3667,23,50,84
+2026-12-18,expertise,No particular expertise,1736,552,11,20,30
+2026-12-18,field,Annotation,1904,661,15,40,75
+2026-12-18,field,Finance,484,275,60,80,113
+2026-12-18,field,Languages,3751,888,12,20,30
+2026-12-18,field,Law,355,189,55,80,110
+2026-12-18,field,Math & stats,330,162,50,75,121
+2026-12-18,field,Medicine,730,429,50,83,130
+2026-12-18,field,Operations,297,146,50,80,100
+2026-12-18,field,Software,1342,680,40,60,80
+2026-12-18,field,Voice & speech,1399,322,10,20,24
+2026-12-18,field,Writing,271,136,15,42,70
+2026-12-18,language,Arabic,223,25,12,20,30
+2026-12-18,language,Bengali,97,10,7,15,30
+2026-12-18,language,Bulgarian,75,41,5,10,14
+2026-12-18,language,Catalan,26,8,11,20,170
+2026-12-18,language,Chinese,231,64,13,30,40
+2026-12-18,language,Croatian,36,7,9,26,30
+2026-12-18,language,Czech,61,8,9,30,170
+2026-12-18,language,Danish,127,47,7,12,14
+2026-12-18,language,Dutch,152,51,14,30,30
+2026-12-18,language,Finnish,58,11,10,35,50
+2026-12-18,language,French,290,72,15,27,32
+2026-12-18,language,German,284,66,12,17,32
+2026-12-18,language,Greek,75,40,5,10,14
+2026-12-18,language,Gujarati,45,5,4,9,30
+2026-12-18,language,Hebrew,93,42,5,12,14
+2026-12-18,language,Hindi,125,21,10,15,23
+2026-12-18,language,Hungarian,42,7,7,20,170
+2026-12-18,language,Indonesian,75,14,5,15,30
+2026-12-18,language,Italian,163,53,12,21,30
+2026-12-18,language,Japanese,157,40,10,20,60
+2026-12-18,language,Kannada,64,8,5,20,30
+2026-12-18,language,Korean,162,41,10,13,32
+2026-12-18,language,Lithuanian,34,11,20,20,30
+2026-12-18,language,Malay,93,47,7,11,14
+2026-12-18,language,Marathi,98,17,15,20,30
+2026-12-18,language,Norwegian,124,43,5,12,14
+2026-12-18,language,Polish,79,26,17,30,30
+2026-12-18,language,Portuguese,203,50,10,18,30
+2026-12-18,language,Punjabi,46,12,11,20,20
+2026-12-18,language,Romanian,71,44,5,12,14
+2026-12-18,language,Russian,86,23,15,15,40
+2026-12-18,language,Serbian,25,5,20,20,20
+2026-12-18,language,Slovak,26,5,20,24,27
+2026-12-18,language,Spanish,479,111,15,25,40
+2026-12-18,language,Swedish,72,20,10,14,30
+2026-12-18,language,Tagalog,31,8,30,105,170
+2026-12-18,language,Tamil,98,12,8,15,32
+2026-12-18,language,Telugu,100,12,7,11,30
+2026-12-18,language,Thai,47,14,6,8,20
+2026-12-18,language,Turkish,41,12,10,18,38
+2026-12-18,language,Ukrainian,63,40,5,12,14
+2026-12-18,language,Urdu,43,5,9,11,30
+2026-12-18,language,Vietnamese,64,13,7,15,30
+2026-12-18,platform,AfterQuery,289,287,50,75,108
+2026-12-18,platform,Alignerr,547,547,18,40,60
+2026-12-18,platform,Alpheva AI,130,129,110,150,180
+2026-12-18,platform,AnyoneAI,156,63,30,45,150
+2026-12-18,platform,BabelAudio,59,33,7,18,60
+2026-12-18,platform,Begun,132,132,80,100,100
+2026-12-18,platform,Braintrust,41,40,40,75,100
+2026-12-18,platform,Claru,20,20,25,35,55
+2026-12-18,platform,Grayder,33,33,15,25,40
+2026-12-18,platform,IXO,257,235,53,79,105
+2026-12-18,platform,Innodata,43,38,15,15,40
+2026-12-18,platform,LXT,21,7,20,23,25
+2026-12-18,platform,Lionbridge AI,41,24,10,12,13
+2026-12-18,platform,Mercor,370,363,45,70,100
+2026-12-18,platform,Meridial,548,32,20,40,60
+2026-12-18,platform,OneForma,456,5,9,10,30
+2026-12-18,platform,OpenTrain,83,45,10,20,21
+2026-12-18,platform,Patronus AI,72,72,50,55,60
+2026-12-18,platform,Perle,264,6,13,20,20
+2026-12-18,platform,Prolific,495,253,30,30,130
+2026-12-18,platform,RWS TrainAI,128,10,12,14,16
+2026-12-18,platform,Rex,33,29,45,60,70
+2026-12-18,platform,Rise Data Labs,116,88,15,20,20
+2026-12-18,platform,Sovrano,54,19,40,40,40
+2026-12-18,platform,TELUS Digital,77,32,7,9,15
+2026-12-18,platform,Terac,56,21,40,90,100
+2026-12-18,platform,Truelancer AI,58,46,12,60,70
+2026-12-18,platform,Verita AI,20,13,50,60,100
+2026-12-18,platform,Volga Partners,125,74,7,12,18
+2026-12-18,platform,Weekday,201,194,60,70,90
+2026-12-18,platform,Welo Data,380,171,9,22,34
+2026-12-18,platform,Workada,28,27,25,25,25
+2026-12-18,platform,Workbolt,33,32,50,50,60
+2026-12-18,platform,Your Personal AI,282,85,20,20,25
+2026-12-18,platform,micro1,340,327,30,60,80
+2026-12-18,platform,uTest,93,44,15,45,100
